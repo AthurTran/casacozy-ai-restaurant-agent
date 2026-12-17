@@ -4,6 +4,19 @@ Dự án ứng dụng web full-stack cho phép khách hàng quét mã QR tại b
 
 ---
 
+## 🌐 Live Demo
+
+| Cổng ứng dụng | Đường dẫn | Tài khoản demo / Ghi chú |
+| :--- | :--- | :--- |
+| **User App (Khách hàng gọi món QR + AI Waiter)** | https://casacozy-user.vercel.app/menu | Không cần đăng nhập • Bấm **✨ Trợ lý AI** để chat & thêm combo 1 chạm |
+| **Admin Web (Quản trị + AI Business Copilot)** | https://casacozy-admin.vercel.app | `admin` / `12345678` • Quản lý thực đơn, bàn & QR, AI Copilot |
+| **Manager Web (Quản lý ca + AI Business Copilot)** | https://casacozy-manager.vercel.app | `manager` / `12345678` • Điều phối đơn hàng, bàn ăn, AI Copilot |
+| **AI Microservice API Docs (FastAPI Swagger)** | https://casacozy-ai-restaurant-agent.onrender.com/docs | Python FastAPI + Gemini 3.5 Flash-Lite + Metrics `/api/v1/metrics` |
+
+> *Lưu ý: Backend & AI Service chạy trên gói Render Free, nên lần mở đầu tiên sau 15 phút không truy cập có thể mất ~30–45 giây để khởi động.*
+
+---
+
 ## 🧠 Điểm Nổi Bật Về AI Engineering
 * **Python FastAPI AI Microservice (`ai-service/`):** Tách biệt hoàn toàn dịch vụ AI khỏi backend nghiệp vụ, sẵn sàng đóng gói với `Dockerfile`.
 * **AI Waiter Agent (Gemini 3.5 Flash-Lite + Function Calling + Hybrid RAG):** Kết hợp tìm kiếm lai (Dense Embedding `gemini-embedding-001` + Vietnamese BM25 không dấu) với các tools `search_menu`, `build_combo_for_group`, `propose_add_to_cart`.
