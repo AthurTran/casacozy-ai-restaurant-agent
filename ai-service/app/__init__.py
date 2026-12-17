@@ -1,0 +1,1 @@
+"""CasaCozy AI Service package."""
