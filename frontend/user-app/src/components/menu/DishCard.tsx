@@ -38,7 +38,8 @@ export function DishCard({ dish, onOpenDetail, onAddedToCart }: DishCardProps) {
               !dish.isAvailable ? 'grayscale-[60%] opacity-70' : ''
             }`}
             onError={() => setImageError(true)}
-            loading="lazy"
+            referrerPolicy="no-referrer"
+            decoding="async"
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center text-[#8B2323]/40">
